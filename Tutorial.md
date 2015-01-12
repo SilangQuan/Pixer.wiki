@@ -3,17 +3,17 @@ This tutorial will teach how to draw Mario in Pixer. It's really easy and intere
 The final result:
 
 
-##1.Create an canvas with 32*32 resolution.
+####1.Create an canvas with 32*32 resolution.
 
-##2.Load the mario's palette.
+####2.Load the mario's palette.
 
-##3.Draw an outline mario.
+####3.Draw an outline mario.
 
-##4.Color mario.
+####4.Color mario.
 
-##5.Add more details.
+####5.Add more details.
 
-##6.Add effect
+####6.Add effect
 
-##7.ave/Export
+####7.ave/Export
 
