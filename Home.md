@@ -2,7 +2,7 @@
 Welcome to the Pixer wiki!  
 Pixer is the easiest and most beautiful way to create pixel art in computer.
 
-![Download Link](https://cdn1.iconfinder.com/data/icons/hawcons/32/698605-icon-92-inbox-download-128.png)
+[Download](https://sourceforge.net/projects/ipixer/files/?source=navbar)
 ##Feature
 *Layer Management.  
 *Undo/Redo.  
